@@ -1,5 +1,5 @@
 ---
-title: Creación de Páginas Web con GitHub Pages
+title: Creación de Páginas Web con Github Pages
 subtitle: Pasos
 author: Carlos Lesmes
 institute: "USTA"
@@ -14,25 +14,28 @@ format:
 lang: es
 ---
 
-1. Cree un repositorio en GitHub:
-Usted necesita un repositorio en Github para alojar sus archivos web. Cree un repositorio en su cuenta con su nombre de usuario de Github: `usuario.github.io`. 
-Suba sus archivos web (HTML, CSS, JavaScript, images, etc.), asegurese que son archivos estáticos y que estén en la rama principal (main branch) de su repositorio. Generalmente su página web principal debe ser `index.html`.
+1. Cree un repositorio en **Github**:
+Ve a **Github** y cree un nuevo repositorio (o utiliza uno existente). 
 
-2. Configure GitHub Pages:
-Navigate to your repository settings: On GitHub, go to your repository and click on the "Settings" tab.
-Access the Pages section: In the "Code and automation" section of the sidebar, click on "Pages." 
-Choose a publishing source: Under "Build and deployment," you have two main options:
-Deploy from a branch: This is the simplest method. Select the branch containing your website files (usually main or master) and optionally a folder (e.g., /docs). GitHub will automatically build and deploy your site when you push changes to that branch.
-GitHub Actions: For more complex build processes or custom deployments, you can use a GitHub Actions workflow. Select "GitHub Actions" as the source and either choose a starter workflow or create a custom one to define your build and deployment steps.
+2. Si quieres crear un sitio web personalizado para tu nombre de usuario, crea un repositorio llamado username.**Github**.io. 
 
-3. Verify and Access Your Site:
-Wait for deployment: After configuring the publishing source, GitHub Pages will begin building and deploying your site. This may take a few minutes.
-Access your site: Once deployed, your site will be accessible at:
-username.github.io (for personal/organization sites)
-username.github.io/repository_name (for project sites)
+3. Suba sus archivos web: Sube los archivos de tu sitio web (HTML, CSS, JavaScript, etc.) al repositorio creado. 
 
-4. Update Your Site:
-To update your published site, simply push changes to the configured publishing branch in your repository. GitHub Pages will automatically redeploy the updated content.
+4. Configure **Github** Pages:
+En la página del repositorio, haga clic en la pestaña Settings. 
+En el menú de la izquierda, en la sección `Code and automation`, haga clic en Pages. 
 
-5.
+5. En la sección `Build and deployment`, bajo `Source`, seleccione `Deploy from a branch`. 
+
+6. En el menú desplegable de la rama, selecciona la rama que contiene tu sitio web (generalmente la rama main o master) y la carpeta raíz si es necesario. Haga clic en `Save`. 
+
+7. Acceda a su sitio web:
+Después de guardar la configuración, **Github** le mostrará la URL de tu sitio web. 
+
+8. Visita username.**Github**.io/your-repo-name (o username.**Github**.io si usaste el nombre especial) para ver tu sitio web. Tenga en cuenta que la publicación de los cambios puede tardar unos minutos. 
+
+9. Consideraciones Adicionales:
+Contenido del sitio: El archivo `README.md` en la raíz de tu repositorio puede ser la base para la página principal, o puede crear un archivo `index.html` para el contenido. 
+
+10. Repositorios públicos: **Github** Pages es ideal para proyectos de código abierto y está disponible en repositorios públicos. 
 

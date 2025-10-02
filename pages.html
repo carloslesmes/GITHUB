@@ -8,7 +8,7 @@
 
 <meta name="author" content="Carlos Lesmes">
 
-<title>Creación de Páginas Web con GitHub Pages</title>
+<title>Creación de Páginas Web con Github Pages</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -3058,7 +3058,7 @@ vertical-align: -.125em;
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Creación de Páginas Web con GitHub Pages</h1>
+<h1 class="title">Creación de Páginas Web con Github Pages</h1>
 <p class="subtitle lead">Pasos</p>
 </div>
 
@@ -3096,10 +3096,16 @@ vertical-align: -.125em;
 
 
 <ol type="1">
-<li><p>Cree un repositorio en GitHub: Usted necesita un repositorio en Github para alojar sus archivos web. Cree un repositorio en su cuenta con su nombre de usuario de Github: <code>usuario.github.io</code>. Suba sus archivos web (HTML, CSS, JavaScript, images, etc.), asegurese que son archivos estáticos y que estén en la rama principal (main branch) de su repositorio. Generalmente su página web principal debe ser <code>index.html</code>.</p></li>
-<li><p>Configure GitHub Pages: Navigate to your repository settings: On GitHub, go to your repository and click on the “Settings” tab. Access the Pages section: In the “Code and automation” section of the sidebar, click on “Pages.” Choose a publishing source: Under “Build and deployment,” you have two main options: Deploy from a branch: This is the simplest method. Select the branch containing your website files (usually main or master) and optionally a folder (e.g., /docs). GitHub will automatically build and deploy your site when you push changes to that branch. GitHub Actions: For more complex build processes or custom deployments, you can use a GitHub Actions workflow. Select “GitHub Actions” as the source and either choose a starter workflow or create a custom one to define your build and deployment steps.</p></li>
-<li><p>Verify and Access Your Site: Wait for deployment: After configuring the publishing source, GitHub Pages will begin building and deploying your site. This may take a few minutes. Access your site: Once deployed, your site will be accessible at: username.github.io (for personal/organization sites) username.github.io/repository_name (for project sites)</p></li>
-<li><p>Update Your Site: To update your published site, simply push changes to the configured publishing branch in your repository. GitHub Pages will automatically redeploy the updated content.</p></li>
+<li><p>Cree un repositorio en <strong>Github</strong>: Ve a <strong>Github</strong> y cree un nuevo repositorio (o utiliza uno existente).</p></li>
+<li><p>Si quieres crear un sitio web personalizado para tu nombre de usuario, crea un repositorio llamado username.<strong>Github</strong>.io.</p></li>
+<li><p>Suba sus archivos web: Sube los archivos de tu sitio web (HTML, CSS, JavaScript, etc.) al repositorio creado.</p></li>
+<li><p>Configure <strong>Github</strong> Pages: En la página del repositorio, haga clic en la pestaña Settings. En el menú de la izquierda, en la sección <code>Code and automation</code>, haga clic en Pages.</p></li>
+<li><p>En la sección <code>Build and deployment</code>, bajo <code>Source</code>, seleccione <code>Deploy from a branch</code>.</p></li>
+<li><p>En el menú desplegable de la rama, selecciona la rama que contiene tu sitio web (generalmente la rama main o master) y la carpeta raíz si es necesario. Haga clic en <code>Save</code>.</p></li>
+<li><p>Acceda a su sitio web: Después de guardar la configuración, <strong>Github</strong> le mostrará la URL de tu sitio web.</p></li>
+<li><p>Visita username.<strong>Github</strong>.io/your-repo-name (o username.<strong>Github</strong>.io si usaste el nombre especial) para ver tu sitio web. Tenga en cuenta que la publicación de los cambios puede tardar unos minutos.</p></li>
+<li><p>Consideraciones Adicionales: Contenido del sitio: El archivo <code>README.md</code> en la raíz de tu repositorio puede ser la base para la página principal, o puede crear un archivo <code>index.html</code> para el contenido.</p></li>
+<li><p>Repositorios públicos: <strong>Github</strong> Pages es ideal para proyectos de código abierto y está disponible en repositorios públicos.</p></li>
 </ol>
 
 </main>
