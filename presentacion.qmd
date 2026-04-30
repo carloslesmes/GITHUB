@@ -1,0 +1,54 @@
+---
+title: "Presentación en Quarto"
+author: "Carlos Lesmes"
+format: 
+  revealjs: 
+    theme: solarized
+    logo: logoUsta.png
+    footer: "Presentación USTA"
+slide-number: true
+df-print: kable
+code-overflow: scroll
+---
+
+
+## R
+```{r}
+#| echo: TRUE
+library(ggplot2)
+ggplot(mtcars, aes(hp, mpg, color = am)) +
+  geom_point() +
+  geom_smooth(formula = y ~ x, method = "loess")
+``` 
+
+## Python
+
+```{python}
+#| echo: TRUE
+import math
+math.sqrt(math.pi)
+```
+
+
+## Julia
+```{julia}
+#| echo: TRUE
+using Statistics
+x=[1,2,3,4,5]
+mean(x)
+```
+
+## Tabsets
+
+
+::: {.panel-tabset}
+
+### Pestaña A
+
+Contenido de la pestaña `A`
+
+### Pestaña  B
+
+Contenido de la pestaña `B`
+
+:::
